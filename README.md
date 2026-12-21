@@ -14,6 +14,7 @@
 | 生图 Skill | 配齐 8 个生图 Skill：3D 解说插画、商品摄影、专业生图编辑、品牌视觉、图片倒推提示词、手机 UI、吉祥物 Logo、网站 UI | `muse-image-generation/SKILL.md` |
 | 生图构图 | 同一角色试 108 种构图，另附 75 种光影库 | `muse-image-composition/SKILL.md` |
 | 视频世界巡游 | 同一角色一镜到底穿越 8 个世界，30 秒 | `muse-video-world-tour/SKILL.md` |
+| 视频复刻 | 把参考短视频拆解（时长、切点、节拍、构图坐标）再按镜头套模板复刻，首帧驱动版、纯文版都有 | `muse-video-replica/SKILL.md` |
 | 装 Skill 检查清单 | 装任何 Skill 之前先过的安全和质量检查 | `muse-skill-install/SKILL.md` |
 
 先读 `muse-skill-install/SKILL.md` 再装别的 Skill。
@@ -24,6 +25,7 @@
 - 生图 Skill：@facaishijia 2026-12-19 的帖子，8 个 GitHub 项目
 - 生图构图、光影库、视频巡游：@uniyume（かなまる）2026-12-18 至 2026-12-20 的帖子，108 构图、75 光影、Jolly 世界巡游视频提示词
 - 检查清单：同类播主研究的公开资料总结（@Tanghulu188、@meydeey、@licoycn、@bobolv235824、@Karloeb0，GitHub 整理者 laolaoshiren）
+- 视频复刻：@Gavin118118 2026-12-21 的帖子，介绍开源项目 muse-video-replica（https://github.com/Jasper1277/muse-video-replica）
 
 ## 已核对过的地方（别当成没核对过）
 
